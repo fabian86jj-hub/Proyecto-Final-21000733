@@ -1,0 +1,13 @@
+#Default ignore files
+/shelf/
+/workspace.xml
+
+#Ignored defaul folder with query files
+/queries/
+
+#Datasource local storage ignore files
+/Datasource/
+/Datasource.local.xml/
+
+#Editor-based HTTP Client requests
+/httpRequests/
